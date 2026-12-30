@@ -6,6 +6,7 @@ Indie builder focused on **remote AI coding environments**, **Claude Code workfl
 
 | Project | Description | Link |
 | :--- | :--- | :--- |
+| **claude-code-remote-kit** | Zero-dependency Linux `tmux` keep-alive, SSH healthcheck & mobile `git diff` toolkit for remote Claude Code sessions (MIT) | [Repository](https://github.com/violetlmy/claude-code-remote-kit) |
 | **ReClaude** | Dedicated cloud Linux dev hosts & mobile companion for Claude Code | [reclaude.si](https://reclaude.si) |
 | **dev-stack-router** | Zero-dependency Python 3 CLI benchmark for AI coding seat vs API token routing | [Repository](https://github.com/violetlmy/dev-stack-router) |
 | **ai-daichong** | Claude Pro / SuperGrok / ChatGPT Plus subscription paths & remote dev architecture notes | [Repository](https://github.com/violetlmy/ai-daichong) |
